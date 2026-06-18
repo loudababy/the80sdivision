@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The 80's Division | 80s Coverband Netherlands – Book for Events</title>
+<meta name="description" content="The 80's Division is an 80s coverband from the Netherlands playing new wave, pop rock and synth-driven anthems. Available for festivals, corporate events and private parties across Europe. Book us today.">
+<meta name="keywords" content="80s coverband Netherlands, 80s band boeken, coverband jaren 80, The 80s Division, new wave band, pop rock coverband, synth band, coverband inhuren, live band evenement">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="The 80's Division | 80s Coverband Netherlands">
+<meta property="og:description" content="A group of friends obsessed with the music of the 1980s. Not your ordinary coverband. Book The 80's Division for your festival, corporate event or private party.">
+<meta property="og:image" content="band-photo.jpg">
+<meta property="og:locale" content="en_NL">
+
+<!-- Twitter/X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The 80's Division | 80s Coverband Netherlands">
+<meta name="twitter:description" content="A group of friends obsessed with the music of the 1980s. Book The 80's Division for your event.">
+<meta name="twitter:image" content="band-photo.jpg">
+
+<!-- Schema.org structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "The 80's Division",
+  "alternateName": "The Royaltease",
+  "description": "An 80s coverband from the Netherlands playing new wave, pop rock and synth-driven anthems. Available for festivals, corporate events and private parties across Europe.",
+  "genre": ["80s", "New Wave", "Pop Rock", "Synth Pop"],
+  "foundingLocation": {
+    "@type": "Place",
+    "name": "Netherlands"
+  },
+  "url": "https://www.the80sdivision.com",
+  "email": "bookings@the80sdivision.com",
+  "telephone": "+31653943184",
+  "sameAs": [
+    "https://www.facebook.com/The-Royaltease-404926822897999/",
+    "https://www.instagram.com/the80sdivision/"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Righteous&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --purple: #cc0a0a;
+    --purple-light: #ff3a3a;
+    --pink: #0d0000;
+    --blue: #06B6D4;
+    --gold: #F59E0B;
+    --dark: #050505;
+    --dark-2: #0a0a0a;
+    --dark-3: #0f0f0f;
+    --text: #E2E8F0;
+    --text-muted: #94A3B8;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--dark);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── SCANLINE OVERLAY ─────────────────────────────── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.06) 2px,
+      rgba(0,0,0,0.06) 4px
+    );
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  /* ── NAV ──────────────────────────────────────────── */
+  nav {
+    position: fixed;
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(90%, 900px);
+    background: rgba(5,5,5,0.75);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(204,10,10,0.25);
+    border-radius: 60px;
+    padding: 0.75rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    transition: border-color 0.3s;
+  }
+  nav:hover { border-color: rgba(204,10,10,0.5); }
+
+  .nav-logo {
+    display: block;
+    line-height: 0;
+    text-decoration: none;
+  }
+  .nav-logo img {
+    height: 44px;
+    width: auto;
+    display: block;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+    cursor: pointer;
+  }
+  .nav-links a:hover { color: var(--purple-light); }
+
+  .nav-book {
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    color: #fff !important;
+    padding: 0.45rem 1.25rem;
+    border-radius: 30px;
+    font-weight: 600 !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: opacity 0.2s, transform 0.2s !important;
+    cursor: pointer;
+  }
+  .nav-book:hover { opacity: 0.88; transform: scale(1.04) !important; color: #fff !important; }
+
+  .hamburger {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+    padding: 4px;
+  }
+  .hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--text);
+    border-radius: 2px;
+    transition: transform 0.3s, opacity 0.3s;
+  }
+
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(5,5,5,0.97);
+    z-index: 1001;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-family: 'Righteous', sans-serif;
+    font-size: 2rem;
+    color: var(--text);
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    transition: color 0.2s;
+  }
+  .mobile-menu a:hover { color: var(--purple-light); }
+  .mobile-close {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    background: rgba(204,10,10,0.2);
+    border: 1px solid rgba(204,10,10,0.5);
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.4rem;
+    cursor: pointer;
+    z-index: 1;
+    line-height: 1;
+  }
+
+  /* ── HERO ─────────────────────────────────────────── */
+  #hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    overflow: hidden;
+    padding: 8rem 0 4rem;
+  }
+
+  .hero-photo-wrap {
+    position: absolute;
+    inset: 0;
+    animation: fadeIn 1.2s ease both;
+  }
+
+  .hero-band-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 55%;
+    display: block;
+  }
+  @media (min-width: 768px) {
+    .hero-band-photo { object-position: center top; }
+  }
+
+  .hero-photo-top-fade {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 50%;
+    background: linear-gradient(to bottom, rgba(5,5,5,0.85) 0%, rgba(5,5,5,0.4) 50%, transparent 100%);
+    pointer-events: none;
+  }
+
+  .hero-photo-bottom-fade {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 35%;
+    background: linear-gradient(to top, var(--dark) 0%, transparent 100%);
+    pointer-events: none;
+  }
+
+  .hero-photo-side-fades {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(5,5,5,0.5) 0%, transparent 20%, transparent 80%, rgba(5,5,5,0.5) 100%);
+    pointer-events: none;
+  }
+
+  .hero-glow {
+    position: absolute;
+    width: 600px;
+    height: 350px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(204,10,10,0.3) 0%, transparent 70%);
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    animation: glowPulse 4s ease-in-out infinite;
+  }
+  @keyframes glowPulse {
+    0%, 100% { opacity: 0.7; transform: translateX(-50%) scale(1); }
+    50% { opacity: 1; transform: translateX(-50%) scale(1.1); }
+  }
+
+  .hero-grid {
+    position: absolute;
+    bottom: 0; left: -20%; right: -20%;
+    height: 55%;
+    background-image:
+      linear-gradient(rgba(204,10,10,0.18) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(204,10,10,0.12) 1px, transparent 1px);
+    background-size: 80px 80px;
+    transform: perspective(600px) rotateX(65deg);
+    transform-origin: center bottom;
+    opacity: 0.35;
+    pointer-events: none;
+    mask-image: linear-gradient(to top, black 0%, black 40%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to top, black 0%, black 40%, transparent 100%);
+  }
+
+  .hero-top {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+  }
+
+  .hero-bottom {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 0 1.5rem;
+  }
+
+  .hero-logo-wrap {
+    position: relative;
+    display: inline-block;
+    animation: fadeUp 0.8s ease 0.15s both;
+  }
+  .hero-logo {
+    width: min(520px, 85vw);
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 0 30px rgba(204,10,10,0.5)) drop-shadow(0 0 60px rgba(255,58,58,0.25));
+  }
+  .hero-logo-glitch {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    animation: imgGlitch 6s infinite;
+    pointer-events: none;
+    filter: drop-shadow(0 0 8px rgba(255,58,58,0.9));
+  }
+  @keyframes imgGlitch {
+    0%, 92%, 100% { opacity: 0; clip-path: inset(0 0 100% 0); transform: translate(0); }
+    93%  { opacity: 1; clip-path: inset(15% 0 55% 0); transform: translate(-6px, 2px); filter: hue-rotate(180deg) drop-shadow(0 0 8px rgba(6,182,212,0.9)); }
+    94%  { opacity: 1; clip-path: inset(55% 0 15% 0); transform: translate(6px, -2px); filter: hue-rotate(90deg) drop-shadow(0 0 8px rgba(255,58,58,0.9)); }
+    94.5%{ opacity: 0; clip-path: inset(0 0 100% 0); transform: translate(0); }
+    95%  { opacity: 1; clip-path: inset(30% 0 40% 0); transform: translate(-3px, 3px); filter: hue-rotate(270deg) drop-shadow(0 0 8px rgba(204,10,10,0.9)); }
+    96%  { opacity: 0; clip-path: inset(0 0 100% 0); transform: translate(0); }
+  }
+
+  .hero-year {
+    display: inline-block;
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    font-family: 'Righteous', sans-serif;
+    letter-spacing: 0.3em;
+    color: var(--pink);
+    text-shadow: 0 0 20px rgba(255,58,58,0.6);
+    margin-top: 0.5rem;
+    animation: fadeUp 0.8s ease 0.3s both;
+  }
+
+  .hero-tagline {
+    max-width: 600px;
+    font-size: clamp(1.05rem, 2.2vw, 1.5rem);
+    font-weight: 300;
+    color: var(--text);
+    line-height: 1.5;
+    margin: 0 auto 1.75rem;
+    padding: 0;
+    text-shadow: 0 2px 16px rgba(5,5,5,0.9), 0 0 30px rgba(5,5,5,0.7);
+    animation: fadeUp 0.8s ease 0.45s both;
+  }
+
+  .hero-formerly {
+    font-size: 0.78rem;
+    font-style: italic;
+    color: var(--text-muted);
+    margin: -1rem auto 1.75rem;
+    animation: fadeUp 0.8s ease 0.55s both;
+  }
+  .hero-formerly a {
+    color: var(--text-muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color 0.2s;
+  }
+  .hero-formerly a:hover { color: var(--purple-light); }
+
+  .hero-ctas {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: fadeUp 0.8s ease 0.6s both;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    padding: 0.85rem 2.2rem;
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 0 30px rgba(204,10,10,0.4);
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 0 45px rgba(204,10,10,0.6);
+  }
+
+  .btn-ghost {
+    display: inline-block;
+    padding: 0.85rem 2.2rem;
+    background: transparent;
+    color: var(--text);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    border: 1px solid rgba(226,232,240,0.2);
+    transition: border-color 0.2s, color 0.2s, transform 0.2s;
+  }
+  .btn-ghost:hover {
+    border-color: var(--purple-light);
+    color: var(--purple-light);
+    transform: translateY(-2px);
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 1.75rem;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    animation: fadeIn 1.5s ease 1.2s both;
+  }
+  .scroll-arrow {
+    width: 20px;
+    height: 20px;
+    border-right: 2px solid var(--purple-light);
+    border-bottom: 2px solid var(--purple-light);
+    transform: rotate(45deg) translate(-3px, -3px);
+    animation: bounce 1.8s ease-in-out infinite;
+  }
+  @keyframes bounce {
+    0%, 100% { transform: rotate(45deg) translate(-3px, -3px); }
+    50% { transform: rotate(45deg) translate(-3px, 2px); }
+  }
+
+  /* ── SECTIONS ─────────────────────────────────────── */
+  section { padding: 6rem 1.5rem; position: relative; z-index: 1; }
+
+  .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--purple-light);
+    margin-bottom: 0.75rem;
+    position: relative;
+    padding-left: 1.5rem;
+  }
+  .section-label::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1rem;
+    height: 2px;
+    background: var(--purple-light);
+  }
+
+  .section-title {
+    font-family: 'Righteous', sans-serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.1;
+    margin-bottom: 1.25rem;
+    text-transform: uppercase;
+  }
+
+  .neon-text-purple {
+    text-shadow: 0 0 30px rgba(204,10,10,0.7), 0 0 60px rgba(204,10,10,0.35);
+    color: var(--purple-light);
+  }
+  .neon-text-pink {
+    text-shadow: 0 0 30px rgba(255,58,58,0.7), 0 0 60px rgba(204,10,10,0.4);
+    color: var(--purple-light);
+  }
+  .neon-text-blue {
+    text-shadow: 0 0 30px rgba(6,182,212,0.6);
+    color: var(--blue);
+  }
+
+  /* ── ABOUT ────────────────────────────────────────── */
+  #about { background: var(--dark-2); }
+
+  .about-divider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--purple), transparent);
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .about-visual {
+    position: relative;
+    aspect-ratio: 4/3;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(204,10,10,0.3);
+  }
+
+  .about-visual-inner {
+    width: 100%;
+    height: 100%;
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(204,10,10,0.25) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 20%, rgba(255,58,58,0.2) 0%, transparent 50%),
+      radial-gradient(ellipse at 60% 80%, rgba(6,182,212,0.15) 0%, transparent 50%),
+      var(--dark-3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .band-icon {
+    width: 80px;
+    height: 80px;
+    opacity: 0.5;
+  }
+
+  .about-badge {
+    position: absolute;
+    bottom: 1.25rem;
+    left: 1.25rem;
+    background: rgba(5,5,5,0.85);
+    border: 1px solid rgba(204,10,10,0.4);
+    border-radius: 10px;
+    padding: 0.65rem 1rem;
+    backdrop-filter: blur(8px);
+  }
+  .about-badge-value {
+    font-family: 'Righteous', sans-serif;
+    font-size: 1.6rem;
+    color: var(--purple-light);
+    line-height: 1;
+  }
+  .about-badge-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .about-blocks { display: flex; flex-direction: column; gap: 1.5rem; }
+  .about-block { border-left: 2px solid rgba(204,10,10,0.4); padding-left: 1.25rem; }
+  .about-block-title {
+    font-family: 'Righteous', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 0.06em;
+    color: var(--purple-light);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+  }
+  .about-block p {
+    color: var(--text-muted);
+    line-height: 1.8;
+    font-size: 0.9rem;
+    margin: 0 0 1rem;
+  }
+
+  .about-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+  .stat-box {
+    background: rgba(204,10,10,0.08);
+    border: 1px solid rgba(204,10,10,0.2);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    transition: border-color 0.25s, background 0.25s;
+    cursor: default;
+  }
+  .stat-box:hover {
+    border-color: rgba(204,10,10,0.5);
+    background: rgba(204,10,10,0.14);
+  }
+  .stat-value {
+    font-family: 'Righteous', sans-serif;
+    font-size: 1.8rem;
+    color: var(--purple-light);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 0.3rem;
+  }
+
+  /* ── BAND MEMBERS ─────────────────────────────────── */
+  .members-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+    margin-top: 3.5rem;
+  }
+
+  .member-card {
+    background: var(--dark-3);
+    border: 1px solid rgba(204,10,10,0.15);
+    border-radius: 14px;
+    padding: 1.75rem 1.25rem;
+    text-align: center;
+    transition: border-color 0.25s, transform 0.25s;
+    cursor: default;
+  }
+  .member-card:hover {
+    border-color: rgba(204,10,10,0.45);
+    transform: translateY(-4px);
+  }
+
+  .member-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Righteous', sans-serif;
+    font-size: 1.4rem;
+    color: #fff;
+    position: relative;
+  }
+  .member-avatar::after {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    background: linear-gradient(135deg, var(--purple), var(--pink)) border-box;
+    -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: destination-out;
+    mask-composite: exclude;
+  }
+
+  .member-name {
+    font-family: 'Righteous', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.25rem;
+  }
+  .member-role {
+    font-size: 0.75rem;
+    color: var(--purple-light);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  /* ── MUSIC ────────────────────────────────────────── */
+  #music {
+    background: transparent;
+    overflow: hidden;
+    padding-bottom: 2rem;
+  }
+  #music::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: -20%; right: -20%;
+    height: 70%;
+    background-image:
+      linear-gradient(rgba(204,10,10,0.18) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(204,10,10,0.12) 1px, transparent 1px);
+    background-size: 80px 80px;
+    transform: perspective(600px) rotateX(65deg);
+    transform-origin: center bottom;
+    opacity: 0.3;
+    pointer-events: none;
+    mask-image: linear-gradient(to top, black 0%, black 30%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to top, black 0%, black 30%, transparent 100%);
+    z-index: 0;
+  }
+
+  .music-header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+  }
+
+  .tracks-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .track-card {
+    background: var(--dark-3);
+    border: 1px solid rgba(204,10,10,0.15);
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    transition: border-color 0.25s, transform 0.25s;
+    cursor: pointer;
+  }
+  .track-card:hover {
+    border-color: rgba(255,58,58,0.4);
+    transform: translateX(4px);
+  }
+
+  .track-art {
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .track-art-1 { background: linear-gradient(135deg, #1a0a3e, #7C3AED); }
+  .track-art-2 { background: linear-gradient(135deg, #3a0a1e, #EC4899); }
+  .track-art-3 { background: linear-gradient(135deg, #0a1e3a, #06B6D4); }
+  .track-art-4 { background: linear-gradient(135deg, #2a1a0a, #F59E0B); }
+
+  .play-btn {
+    width: 28px;
+    height: 28px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .play-btn svg { width: 10px; height: 10px; fill: #fff; margin-left: 1px; }
+
+  .track-info { flex: 1; min-width: 0; }
+  .track-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .track-original {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .track-duration {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .spotify-embed {
+    background: var(--dark-3);
+    border: 1px solid rgba(204,10,10,0.15);
+    border-radius: 14px;
+    padding: 2rem;
+    text-align: center;
+  }
+  .spotify-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text-muted);
+  }
+  .spotify-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1DB954;
+  }
+  .spotify-logo svg { width: 28px; height: 28px; fill: #1DB954; }
+
+  .video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .video-card {
+    background: var(--dark-3);
+    border: 1px solid rgba(204,10,10,0.15);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: border-color 0.25s, transform 0.25s;
+    cursor: pointer;
+  }
+  .video-card:hover { border-color: rgba(6,182,212,0.4); transform: translateY(-3px); }
+
+  .video-thumb {
+    aspect-ratio: 16/9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .video-thumb-1 {
+    background: linear-gradient(135deg, #0a0a2e 0%, #1a0a3e 50%, #2a0a1e 100%);
+  }
+  .video-thumb-2 {
+    background: linear-gradient(135deg, #0a1a0a 0%, #0a1e3a 50%, #1a0a3e 100%);
+  }
+
+  .video-play-btn {
+    width: 56px;
+    height: 56px;
+    background: rgba(255,255,255,0.12);
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, transform 0.2s;
+    backdrop-filter: blur(4px);
+  }
+  .video-card:hover .video-play-btn {
+    background: rgba(204,10,10,0.5);
+    transform: scale(1.1);
+  }
+  .video-play-btn svg { width: 20px; height: 20px; fill: #fff; margin-left: 3px; }
+
+  .video-label {
+    padding: 1rem 1.25rem;
+  }
+  .video-title { font-weight: 600; font-size: 0.9rem; margin-bottom: 0.2rem; }
+  .video-meta { font-size: 0.75rem; color: var(--text-muted); }
+
+  /* ── BOOKING ──────────────────────────────────────── */
+  #booking {
+    background: var(--dark-2);
+    position: relative;
+    overflow: hidden;
+  }
+  #booking::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(255,58,58,0.1) 0%, transparent 65%);
+    pointer-events: none;
+  }
+
+  .booking-inner {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .booking-info h2 { margin-bottom: 1rem; }
+
+  .booking-points {
+    list-style: none;
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .booking-points li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+  .bp-icon {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    flex-shrink: 0;
+    margin-top: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .bp-icon svg { width: 11px; height: 11px; fill: #fff; }
+
+  .contact-form {
+    background: var(--dark-3);
+    border: 1px solid rgba(204,10,10,0.2);
+    border-radius: 16px;
+    padding: 2.5rem;
+  }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+  }
+  .form-group:last-child { margin-bottom: 0; }
+  .form-group.full-width { grid-column: 1 / -1; }
+
+  .form-group label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(204,10,10,0.2);
+    border-radius: 8px;
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    padding: 0.7rem 1rem;
+    outline: none;
+    transition: border-color 0.2s, background 0.2s;
+    width: 100%;
+  }
+  .form-group input::placeholder,
+  .form-group textarea::placeholder { color: rgba(148,163,184,0.5); }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--purple-light);
+    background: rgba(204,10,10,0.07);
+  }
+  .form-group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2394A3B8' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-color: rgba(255,255,255,0.04);
+    cursor: pointer;
+  }
+  .form-group select option { background: #1a1a3e; color: var(--text); }
+  .form-group textarea { resize: vertical; min-height: 110px; }
+
+  .submit-btn {
+    width: 100%;
+    padding: 0.9rem;
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 0 25px rgba(204,10,10,0.35);
+  }
+  .submit-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: 0 0 40px rgba(204,10,10,0.5);
+  }
+
+  .form-status {
+    display: none;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+  }
+  .form-status.success {
+    display: block;
+    background: rgba(16,185,129,0.12);
+    border: 1px solid rgba(16,185,129,0.3);
+    color: #6EE7B7;
+  }
+
+  /* ── FOOTER ───────────────────────────────────────── */
+  footer {
+    background: var(--dark);
+    border-top: 1px solid rgba(204,10,10,0.15);
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  .footer-logo img {
+    height: 80px;
+    width: auto;
+    margin-bottom: 1rem;
+  }
+  .footer-tagline {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+  .footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .social-link {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(204,10,10,0.25);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--text-muted);
+    transition: border-color 0.2s, color 0.2s, background 0.2s;
+    cursor: pointer;
+  }
+  .social-link:hover {
+    border-color: var(--purple-light);
+    color: var(--purple-light);
+    background: rgba(204,10,10,0.1);
+  }
+  .social-link svg { width: 18px; height: 18px; fill: currentColor; }
+
+  .footer-phone {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    margin-top: 0.75rem;
+    transition: color 0.2s;
+  }
+  .footer-phone:hover { color: var(--purple-light); }
+
+  .footer-bottom {
+    color: rgba(148,163,184,0.4);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    margin-top: 1rem;
+  }
+
+  /* ── ANIMATIONS ───────────────────────────────────── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  /* ── REDUCED MOTION ───────────────────────────────── */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    .reveal { opacity: 1; transform: none; }
+  }
+
+  /* ── RESPONSIVE ───────────────────────────────────── */
+  @media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .about-visual { max-width: 480px; }
+    .members-grid { grid-template-columns: repeat(2, 1fr); }
+    .booking-inner { grid-template-columns: 1fr; gap: 3rem; }
+    .tracks-grid { grid-template-columns: 1fr; }
+    .video-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 640px) {
+    nav { padding: 0.65rem 1.25rem; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .members-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-stats { grid-template-columns: repeat(3, 1fr); }
+    .form-row { grid-template-columns: 1fr; }
+    .contact-form { padding: 1.5rem; }
+    section { padding: 4rem 1.25rem; }
+    .section-title { font-size: 1.65rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- STARFIELD -->
+<canvas id="starfield" style="position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;"></canvas>
+
+<!-- NAV -->
+<nav aria-label="Main navigation">
+  <a href="#hero" class="nav-logo" aria-label="The 80's Division – Home"><img src="logo.png" alt="The 80's Division"></a>
+  <ul class="nav-links">
+    <li><a href="#about">Info</a></li>
+    <li><a href="#music">Listen</a></li>
+    <li><a href="#booking" class="nav-book">Book Us</a></li>
+  </ul>
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <button class="mobile-close" id="closeMenu" aria-label="Close menu">&#x2715;</button>
+  <a href="#about" class="mm-link">Info</a>
+  <a href="#music" class="mm-link">Listen</a>
+  <a href="#booking" class="mm-link">Book Us</a>
+</div>
+
+<!-- HERO -->
+<section id="hero" aria-label="Hero">
+  <div class="hero-photo-wrap">
+    <picture>
+      <source media="(min-width: 768px)" srcset="band-photo-desktop.jpg">
+      <img src="band-photo.jpg" alt="The 80's Division, 80s coverband from the Netherlands, performing live on stage" class="hero-band-photo">
+    </picture>
+    <div class="hero-photo-top-fade" aria-hidden="true"></div>
+    <div class="hero-photo-bottom-fade" aria-hidden="true"></div>
+    <div class="hero-photo-side-fades" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero-top">
+    <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;">The 80's Division - 80s Coverband Netherlands</h1>
+    <div class="hero-logo-wrap" role="img" aria-label="The 80's Division" style="display:block; margin:0 auto; width:min(420px, 70vw);">
+      <img src="logo.png" alt="The 80's Division" class="hero-logo" style="width:100%; height:auto;">
+      <img src="logo.png" alt="" class="hero-logo-glitch" aria-hidden="true" style="width:100%; height:auto;">
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <p class="hero-tagline">The hits of the alternative 1980s, played the way they deserve.</p>
+    <p class="hero-formerly">Formerly known as <a href="https://theroyaltease.wixsite.com/theroyaltease" target="_blank" rel="noopener">The Royaltease</a></p>
+    <div class="hero-ctas">
+      <a href="#booking" class="btn-primary">BOOK US</a>
+      <a href="#music" class="btn-ghost">HEAR US PLAY</a>
+    </div>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="about-heading">
+  <div class="about-divider" aria-hidden="true"></div>
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-visual reveal" aria-hidden="true">
+        <div class="about-visual-inner" style="padding:0;">
+          <img src="band-photo-2.jpg" alt="The 80's Division live in concert, 80s coverband Netherlands" style="width:100%; height:100%; object-fit:cover; display:block; transform:scale(1.1); transform-origin:top right;">
+        </div>
+        <div class="about-badge">
+          <div class="about-badge-value">500+</div>
+          <div class="about-badge-label">Shows Played</div>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <span class="section-label reveal">Our Story</span>
+        <h2 class="section-title reveal reveal-delay-1" id="about-heading">
+          A complete <span class="neon-text-pink">tribute to an era</span>
+        </h2>
+        <div class="about-blocks">
+          <div class="about-block reveal reveal-delay-1">
+            <p>The 80's Division, formerly known as The Royaltease, is a group of friends who couldn't get enough of the alternative hits of the 1980s. Think Talking Heads, The Cure, Gary Numan, David Bowie, Blondie, and more. Bands that shaped a generation but rarely get the obvious coverband treatment, and that's exactly the gap we wanted to fill.</p>
+            <p>We're not your ordinary band that plays 80s songs, we're a group of musicians who study them, learn why they work, and put in the hours to do them justice. That's also why our setlist looks a little different, we pick the songs that surprise people, the ones that bring a smile of recognition with a bit of an edge.</p>
+            <p>Combined with video projections and a band that's genuinely into what they're playing, what you get on stage isn't a group performing nostalgia. It's six musicians playing the music they actually love.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section id="music" aria-labelledby="music-heading">
+  <div class="section-inner">
+    <div class="music-header">
+      <span class="section-label reveal" style="padding-left:1.5rem;">Listen</span>
+      <h2 class="section-title reveal reveal-delay-1" id="music-heading">
+        Live <span class="neon-text-pink">Performance</span>
+      </h2>
+      <p class="reveal reveal-delay-2" style="color:var(--text-muted); max-width:480px; margin: 0.5rem auto 0; font-size:0.9rem;">
+        See us in action - Live at De Vorstin in Hilversum
+      </p>
+    </div>
+
+    <div class="video-single reveal" style="margin-top:2rem; border-radius:14px; overflow:hidden; border:1px solid rgba(204,10,10,0.2);">
+      <div style="position:relative; padding-bottom:56.25%; height:0;">
+        <iframe
+          src="https://www.youtube.com/embed/bgSZyaurrN4"
+          title="The 80's Division - 80s Coverband Live at De Vorstin Hilversum"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          style="position:absolute; top:0; left:0; width:100%; height:100%;">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" aria-labelledby="booking-heading">
+  <div class="section-inner">
+    <div class="booking-inner">
+      <div class="booking-info">
+        <span class="section-label reveal">Get in Touch</span>
+        <h2 class="section-title reveal reveal-delay-1" id="booking-heading">
+          Book <span class="neon-text-pink">The 80's Division</span>
+        </h2>
+        <p class="reveal reveal-delay-2" style="color:var(--text-muted); font-size:0.9rem; line-height:1.8; margin-bottom:0;">
+          A festival-ready show built to fill any stage, big or small
+        </p>
+
+      </div>
+
+      <div class="contact-form reveal">
+        <form id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jan de Vries" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="jan@example.nl" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+31 6 12345678">
+            </div>
+            <div class="form-group">
+              <label for="date">Event Date</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="venue">Venue / Location</label>
+            <input type="text" id="venue" name="venue" placeholder="Amsterdam, Utrecht, Rotterdam…">
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us More</label>
+            <textarea id="message" name="message" placeholder="Expected audience size, duration, special requests…"></textarea>
+          </div>
+          <button type="submit" class="submit-btn">SEND BOOKING REQUEST</button>
+          <div class="form-status" id="formStatus" role="alert">
+            Message sent! We'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#hero" class="footer-logo" aria-label="The 80's Division – Home"><img src="logo.png" alt="The 80's Division"></a>
+  <div class="footer-socials" aria-label="Social media links">
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/The-Royaltease-404926822897999/?ref=hl" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+      <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/the80sdivision/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+      </svg>
+    </a>
+    <!-- Email -->
+    <a href="mailto:bookings@the80sdivision.com" class="social-link" aria-label="Email">
+      <svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+      </svg>
+    </a>
+  </div>
+  <a href="tel:+31653943184" class="footer-phone" aria-label="Phone number">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;display:inline-block;vertical-align:middle;margin-right:0.4rem;">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.85a16 16 0 0 0 6.29 6.29l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/>
+    </svg>
+    +31 6 53943184
+  </a>
+  <p class="footer-bottom">&copy; 2025 The 80's Division &mdash; All Rights Reserved</p>
+</footer>
+
+<script>
+(function() {
+  const ham = document.getElementById('hamburgerBtn');
+  const menu = document.getElementById('mobileMenu');
+  const close = document.getElementById('closeMenu');
+  const mmLinks = document.querySelectorAll('.mm-link');
+
+  function openMenu() {
+    menu.classList.add('open');
+    ham.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    menu.classList.remove('open');
+    ham.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+  ham.addEventListener('click', openMenu);
+  close.addEventListener('click', closeMenu);
+  mmLinks.forEach(function(link) {
+    link.addEventListener('click', closeMenu);
+  });
+
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(function(el) { observer.observe(el); });
+
+  const form = document.getElementById('bookingForm');
+  const status = document.getElementById('formStatus');
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const name    = form.querySelector('#name').value;
+    const email   = form.querySelector('#email').value;
+    const phone   = form.querySelector('#phone').value;
+    const date    = form.querySelector('#date').value;
+    const venue   = form.querySelector('#venue').value;
+    const message = form.querySelector('#message').value;
+    const body = [
+      'Name: ' + name,
+      'Email: ' + email,
+      'Phone: ' + phone,
+      'Event Date: ' + date,
+      'Venue / Location: ' + venue,
+      '',
+      message
+    ].join('\n');
+    window.location.href = 'mailto:bookings@the80sdivision.com'
+      + '?subject=' + encodeURIComponent('Booking Request – The 80\'s Division')
+      + '&body=' + encodeURIComponent(body);
+  });
+})();
+
+/* ── STARFIELD ─────────────────────────────────── */
+(function() {
+  const canvas = document.getElementById('starfield');
+  const ctx = canvas.getContext('2d');
+  let stars = [];
+
+  function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    initStars();
+  }
+
+  function initStars() {
+    stars = [];
+    const count = Math.floor((canvas.width * canvas.height) / 4000);
+    for (let i = 0; i < count; i++) {
+      stars.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 1.2 + 0.2,
+        alpha: Math.random() * 0.6 + 0.2,
+        flicker: Math.random() * 0.015 + 0.003,
+        phase: Math.random() * Math.PI * 2
+      });
+    }
+  }
+
+  let frame = 0;
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    frame++;
+    for (const s of stars) {
+      const a = s.alpha + Math.sin(s.phase + frame * s.flicker) * 0.2;
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(255,255,255,${Math.max(0, a)})`;
+      ctx.fill();
+    }
+    requestAnimationFrame(draw);
+  }
+
+  window.addEventListener('resize', resize);
+  resize();
+  draw();
+})();
+</script>
+</body>
+</html>
